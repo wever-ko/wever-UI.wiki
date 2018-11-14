@@ -28,6 +28,7 @@
   > * `CurcularBar` <sub><sup>Object</sub></sup> 
 ***  
 ### Methods 
+
 #### create(target)
   > 타겟 컨테이너 안에 CircularBar를 생성한다.  
   > ```javascript
@@ -51,7 +52,7 @@
   > circleGauge.val();
   > ```   
   >  ###### Returns  
-  > * `value` <sub><sup>Number</sub></sup> 
+  > * `value` <sub><sup>Number</sub></sup> <sub>: 현재 설정된 퍼센티지 값</sub> 
   
 #### val(value)
   > 현재 퍼센티지 값을 설정한다.(애니메이션 없음)   
@@ -74,7 +75,7 @@
   > * `mseconds` <sub><sup>Number</sub></sup> <sub>: 애니메이션을 실행할 시간(millisecond)</sub> 
   > * `cb` <sub><sup>Function</sub></sup> <sub>: 애니메이션이 끝났을 때 호출되는 콜백(millisecond)</sub>  
   >  ###### Returns  
-  > * `value` <sub><sup>Number</sub></sup> 
+  > * `value` <sub><sup>Number</sub></sup> <sub>: 현재 설정된 퍼센티지 값</sub> 
 
 #### text()
   > 현재 내부 텍스트 값을 반환한다.   
@@ -82,7 +83,7 @@
   > circleGauge.text();
   > ```   
   >  ###### Returns  
-  > * `text` <sub><sup>String</sub></sup> 
+  > * `text` <sub><sup>String</sub></sup> <sub>: 설정된 내부 텍스트값</sub>
   
 #### text(str)
   > 현재 내부 텍스트 값을 설정한다.   
@@ -108,21 +109,27 @@
   > circleGauge.textColor('#ff0000');
   > ```
   >  ###### Parameters
-  > * `color` <sub><sup>String</sub></sup>
+  > * `color` <sub><sup>String</sub></sup> <sub>: 설정할 내부 텍스트 색 </sub>
   >  ###### Returns
-  > * `color` <sub><sup>String</sub></sup>
+  > * `color` <sub><sup>String</sub></sup> <sub>: 설정된 내부 텍스트 색 </sub>
   
   #### textSize()
   > 현재 내부 텍스트 크기를 반환한다.
   > ```javascript
   > circleGauge.textSize();
   > ```
+  >  ###### Returns
+  > * `size` <sub><sup>Number</sub></sup> <sub>: 설정된 내부 텍스트 크기값 </sub>
   
   #### textSize(size)
   > 현재 내부 텍스트 크기를 설정한다.
   > ```javascript
   > circleGauge.textSize(20);
   > ```
+  >  ###### Parameters
+  > * `size` <sub><sup>Number</sub></sup> <sub>: 설정할 내부 텍스트 크기값 </sub>
+  >  ###### Returns
+  > * `size` <sub><sup>Number</sub></sup> <sub>: 설정된 내부 텍스트 크기값 </sub>
   
   #### lineWidth()
   > 퍼센티지를 나타내는 선의 굵기를 반환한다.
@@ -130,7 +137,7 @@
   > circleGauge.lineWidth();
   > ```
   >  ###### Returns
-  > * `width` <sub><sup>Number</sub></sup>
+  > * `width` <sub><sup>Number</sub></sup> <sub>: 설정된 퍼센티지 공간 굵기 값 </sub>
   
   #### lineWidth(width)
   > 퍼센티지를 나타내는 선의 굵기를 설정한다.
@@ -138,9 +145,9 @@
   > circleGauge.lineWidth(20);
   > ```
   >  ###### Parameters
-  > * `width` <sub><sup>Number</sub></sup>
+  > * `width` <sub><sup>Number</sub></sup> <sub>: 설정할 퍼센티지 공간 굵기 값 </sub>
   >  ###### Returns
-  > * `width` <sub><sup>Number</sub></sup>
+  > * `width` <sub><sup>Number</sub></sup> <sub>: 설정된 퍼센티지 공간 굵기 값 </sub>
   
   #### lineColor()
   > 퍼센티지를 나타내는 선의 색상을 반환한다.
@@ -148,7 +155,7 @@
   > circleGauge.lineColor();
   > ```
   >  ###### Returns
-  > * `color` <sub><sup>String</sub></sup>
+  > * `color` <sub><sup>String</sub></sup> <sub>: 설정된 퍼센티지 공간 색상 값 </sub>
   
   #### lineColor(color)
   > 퍼센티지를 나타내는 선의 색상을 설정한다.
@@ -156,9 +163,9 @@
   > circleGauge.lineColor('#ff0000');
   > ```
   >  ###### Parameters
-  > * `color` <sub><sup>String</sub></sup>
+  > * `color` <sub><sup>String</sub></sup> <sub>: 설정할 퍼센티지 공간 색상 값 </sub>
   >  ###### Returns
-  > * `color` <sub><sup>String</sub></sup>
+  > * `color` <sub><sup>String</sub></sup> <sub>: 설정된 퍼센티지 공간 색상 값 </sub>
   
   #### emptyLineWidth()
   > 퍼센티지의 나머지 부분의 굵기를 반환한다.
@@ -166,7 +173,7 @@
   > circleGauge.emptyLineWidth();
   > ```
   >  ###### Returns
-  > * `width` <sub><sup>Number</sub></sup>
+  > * `width` <sub><sup>Number</sub></sup> <sub>: 설정된 빈 공간 굵기 값 </sub>
   
   #### emptyLineWidth(width)
   > 퍼센티지의 나머지 부분의 굵기를 설정한다.
@@ -174,27 +181,27 @@
   > circleGauge.emptyLineWidth(20);
   > ```
   >  ###### Parameters
-  > * `width` <sub><sup>Number</sub></sup>
+  > * `width` <sub><sup>Number</sub></sup> <sub>: 설정할 빈 공간 굵기 값 </sub>
   >  ###### Returns
-  > * `width` <sub><sup>Number</sub></sup>
+  > * `width` <sub><sup>Number</sub></sup> <sub>: 설정된 빈 공간 굵기 값 </sub>
   
   #### emptyLineColor()
-  > 퍼센티지의 나머지 부분의 색상을 반환한다.
+  > 퍼센티지의 나머지 부분의 굵기를 반환한다..
   > ```javascript
   > circleGauge.emptyLineColor();
   > ```
   >  ###### Returns
-  > * `color` <sub><sup>String</sub></sup>
-  
+  > * `color` <sub><sup>String</sub></sup> <sub>: 설정된 빈 공간 색상 값 </sub>
+
   #### emptyLineColor(color)
   > 퍼센티지의 나머지 부분의 색상을 설정한다.
   > ```javascript
   > circleGauge.emptyLineColor('#ff0000');
   > ```
   >  ###### Parameters
-  > * `color` <sub><sup>String</sub></sup>
+  > * `color` <sub><sup>String</sub></sup> <sub>: 설정할 빈 공간 색상 값 </sub>
   >  ###### Returns
-  > * `color` <sub><sup>String</sub></sup>
+  > * `color` <sub><sup>String</sub></sup> <sub>: 설정된 빈 공간 색상 값 </sub>
   
   #### bgColor()
   > 현재 내부 텍스트 색을 반환한다.
@@ -202,7 +209,7 @@
   > circleGauge.bgColor();
   > ```
   >  ###### Returns
-  > * `color` <sub><sup>String</sub></sup>
+  > * `color` <sub><sup>String</sub></sup> <sub>: 설정된 배경 색상 값 </sub>
   
   #### bgColor(color)
   > 현재 내부 텍스트 색을 설정한다.
@@ -210,9 +217,9 @@
   > circleGauge.bgColor('#ff0000');
   > ```
   >  ###### Parameters
-  > * `color` <sub><sup>String</sub></sup>
+  > * `color` <sub><sup>String</sub></sup> <sub>: 설정할 내부 텍스트 색상 값 </sub>
   >  ###### Returns
-  > * `color` <sub><sup>String</sub></sup> <sub>: 설정된 soqn xprtmxmtor 값 </sub>
+  > * `color` <sub><sup>String</sub></sup> <sub>: 설정된 내부 텍스트 색상 값 </sub>
 
 #### radius()
 > 반경 값을 반환한다.
