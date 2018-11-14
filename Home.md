@@ -1,3 +1,4 @@
 Welcome to the ygUI wiki!
 
-[[Circle Gauge|CircleGauge]]
+[[Circle Gauge|CircleGauge]]  
+[[Half Circle Gauge|HalfCircleGauge]]
