@@ -8,7 +8,9 @@
   >   lineWidth: 10,
   >   percentage: 70,
   >   radius: 50,
-  >   lineColor: '#d500f9'
+  >   lineColor: '#d500f9',
+  >   text: function(value) {
+  >     return (parseFloat(value) | 0)  + "%";
   > }
   > var circularBar = new CircleGauge(options);
   > ```
@@ -24,6 +26,7 @@
   >   * `showText` <sub><sup>Boolean</sub></sup> <sub>: 내부 텍스트 표시여부 </sub>
   >   * `emptyLineWidth` <sub><sup>Number</sub></sup> <sub>: 빈공간 라인 굵기</sub>
   >   * `emptyLineColor` <sub><sup>String</sub></sup> <sub>: 빈공간 라인 색 </sub>
+  >   * 'text' <sub><sup>Function</sub></sup> <sub>: text 값을 정하는 function, value 변화시마다 호출 </sub>
   >  ###### Returns  
   > * `CurcularBar` <sub><sup>Object</sub></sup> 
 ***  
